@@ -5,6 +5,8 @@ import csv
 import html
 import json
 import re
+import random
+import sys
 import time
 from datetime import datetime
 from pathlib import Path
@@ -73,13 +75,23 @@ def load_existing():
         return {}
 
 
-def fetch_page(page, url: str, attempts: int = 2):
+# v2 (2026-12-15): 公式サイトに負担をかけないよう、1ページごとに間隔をあける。
+# 503/429（混雑・アクセス制限）のときは長めに待ってからやり直す。
+PAGE_INTERVAL_SEC = (3.0, 6.0)      # 1ページごとの待ち時間（秒）の範囲
+BUSY_BACKOFF_SEC = [30, 90, 180]    # 503/429 のときのやり直しまでの待ち時間
+
+
+def polite_sleep():
+    time.sleep(random.uniform(*PAGE_INTERVAL_SEC))
+
+
+def fetch_page(page, url: str, attempts: int = 3):
     last_error = ""
     for attempt in range(1, attempts + 1):
+        status = None
         try:
+            polite_sleep()
             response = page.goto(url, wait_until="domcontentloaded", timeout=60000)
-            # The official pages are server-rendered. A short pause stabilizes the DOM
-            # without the 2-second per-page delay used in the one-facility test.
             page.wait_for_timeout(650)
             source = page.content()
             status = response.status if response else None
@@ -91,7 +103,12 @@ def fetch_page(page, url: str, attempts: int = 2):
         except Exception as e:
             last_error = f"{type(e).__name__}: {e}"
         if attempt < attempts:
-            time.sleep(1.5 * attempt)
+            if status in (429, 503):
+                wait = BUSY_BACKOFF_SEC[min(attempt - 1, len(BUSY_BACKOFF_SEC) - 1)]
+                print(f"  busy (HTTP {status}) -> wait {wait}s and retry", flush=True)
+                time.sleep(wait)
+            else:
+                time.sleep(5 * attempt)
     return None, "", last_error
 
 
@@ -148,7 +165,7 @@ def save_outputs(records_by_no, total_facilities: int):
         status_counts[status] = status_counts.get(status, 0) + 1
 
     obj = {
-        "version": "tokyo-822-v1",
+        "version": "tokyo-822-v2",
         "source": "介護サービス情報公表システム（東京都）",
         "total_facilities": total_facilities,
         "batch_size": 50,
@@ -173,6 +190,39 @@ def save_outputs(records_by_no, total_facilities: int):
         writer.writeheader()
         for row in data:
             writer.writerow({k: row.get(k, "") for k in OUTPUT_FIELDS})
+
+
+def merge_with_previous(result, prev):
+    """v2: 取得に失敗した部分は、前回の正しい値を残す（空欄で上書きしない）。"""
+    if not prev:
+        return result
+    prev_ok = str(prev.get("status") or "").startswith("ok") or prev.get("status") == "partial_http"
+    if not prev_ok:
+        return result
+    feature_failed = result.get("feature_http_status") != 200
+    detail_failed = result.get("detail_http_status") != 200
+    if not feature_failed and not detail_failed:
+        return result
+    merged = dict(result)
+    if feature_failed:
+        for k in ("vacancy", "vacancy_date", "public_value"):
+            merged[k] = prev.get(k, merged.get(k))
+        if merged.get("capacity") is None:
+            merged["capacity"] = prev.get("capacity")
+    if detail_failed:
+        merged["waiting_count"] = prev.get("waiting_count", merged.get("waiting_count"))
+        if merged.get("capacity") is None:
+            merged["capacity"] = prev.get("capacity")
+    if feature_failed and detail_failed:
+        # 今回は全く読めなかった：前回の状態・確認日時をそのまま残す
+        merged["status"] = prev.get("status")
+        merged["checked_at_jst"] = prev.get("checked_at_jst", "")
+        merged["feature_http_status"] = prev.get("feature_http_status")
+        merged["detail_http_status"] = prev.get("detail_http_status")
+    merged["last_attempt_at_jst"] = result.get("checked_at_jst", "")
+    merged["last_error"] = result.get("error", "")
+    merged["error"] = ""
+    return merged
 
 
 def update_one(page, facility):
@@ -317,9 +367,24 @@ def main():
         )
         page = context.new_page()
 
+        failed = 0
+        consecutive_fail = 0
         for i, facility in enumerate(selected, start=1):
+            prev = existing.get(facility["no"])
             result = update_one(page, facility)
+            this_failed = result.get("status") in ("error", "partial_http")
+            failed += 1 if this_failed else 0
+            consecutive_fail = consecutive_fail + 1 if result.get("status") == "error" else 0
+            result = merge_with_previous(result, prev)
             existing[result["no"]] = result
+            if consecutive_fail == 10:
+                # 10施設続けて全く読めない＝サイトに断られている。5分休んでから続ける
+                print("  10 facilities failed in a row -> pause 300s", flush=True)
+                save_outputs(existing, total)
+                time.sleep(300)
+            if consecutive_fail >= 20:
+                print("  20 facilities failed in a row -> stop this run (previous data kept)", flush=True)
+                break
             print(
                 f"[{i}/{len(selected)}] No.{result['no']} {result['facility']} "
                 f"status={result['status']} vacancy={result['vacancy']} "
@@ -332,6 +397,11 @@ def main():
         browser.close()
 
     save_outputs(existing, total)
+    print(f"Batch result: {len(selected)} facilities, failed {failed}")
+    # 半分以上読めなかったら、GitHub Actions を「失敗（赤✕）」にして気づけるようにする
+    if selected and failed * 2 >= len(selected):
+        print("ERROR: more than half of this batch could not be read from the official site.", flush=True)
+        sys.exit(2)
 
 
 if __name__ == "__main__":
