@@ -3,7 +3,7 @@
   "source": "介護サービス情報公表システム（東京都）",
   "total_facilities": 822,
   "batch_size": 50,
-  "generated_at_jst": "2026-12-20T07:50:16+09:00",
+  "generated_at_jst": "2026-12-20T09:39:49+09:00",
   "summary": {
     "records": 822,
     "vacancy_values": 772,
@@ -1023,7 +1023,9 @@
       "status": "ok",
       "error": "",
       "feature_url": "https://www.kaigokensaku.mhlw.go.jp/13/index.php?JigyosyoCd=1370704833-00&ServiceCd=510&action_kouhyou_detail_feature_index=true",
-      "detail_url": "https://www.kaigokensaku.mhlw.go.jp/13/index.php?JigyosyoCd=1370704833-00&ServiceCd=510&action_kouhyou_detail_024_kihon=true"
+      "detail_url": "https://www.kaigokensaku.mhlw.go.jp/13/index.php?JigyosyoCd=1370704833-00&ServiceCd=510&action_kouhyou_detail_024_kihon=true",
+      "last_attempt_at_jst": "2026-12-20T07:50:28+09:00",
+      "last_error": "feature:HTTP 503 | detail:HTTP 503"
     },
     {
       "no": 52,
@@ -1042,7 +1044,9 @@
       "status": "ok",
       "error": "",
       "feature_url": "https://www.kaigokensaku.mhlw.go.jp/13/index.php?JigyosyoCd=1370705509-00&ServiceCd=510&action_kouhyou_detail_feature_index=true",
-      "detail_url": "https://www.kaigokensaku.mhlw.go.jp/13/index.php?JigyosyoCd=1370705509-00&ServiceCd=510&action_kouhyou_detail_024_kihon=true"
+      "detail_url": "https://www.kaigokensaku.mhlw.go.jp/13/index.php?JigyosyoCd=1370705509-00&ServiceCd=510&action_kouhyou_detail_024_kihon=true",
+      "last_attempt_at_jst": "2026-12-20T07:54:57+09:00",
+      "last_error": "feature:HTTP 503 | detail:HTTP 503"
     },
     {
       "no": 53,
@@ -1061,7 +1065,9 @@
       "status": "ok",
       "error": "",
       "feature_url": "https://www.kaigokensaku.mhlw.go.jp/13/index.php?JigyosyoCd=1370702589-00&ServiceCd=510&action_kouhyou_detail_feature_index=true",
-      "detail_url": "https://www.kaigokensaku.mhlw.go.jp/13/index.php?JigyosyoCd=1370702589-00&ServiceCd=510&action_kouhyou_detail_024_kihon=true"
+      "detail_url": "https://www.kaigokensaku.mhlw.go.jp/13/index.php?JigyosyoCd=1370702589-00&ServiceCd=510&action_kouhyou_detail_024_kihon=true",
+      "last_attempt_at_jst": "2026-12-20T07:59:29+09:00",
+      "last_error": "feature:HTTP 503 | detail:HTTP 503"
     },
     {
       "no": 54,
@@ -1074,7 +1080,7 @@
       "waiting_count": null,
       "vacancy_date": "",
       "public_value": "",
-      "checked_at_jst": "2026-12-11T18:35:51+09:00",
+      "checked_at_jst": "2026-12-20T08:04:04+09:00",
       "feature_http_status": null,
       "detail_http_status": null,
       "status": "skipped_no_official_url",
@@ -1099,7 +1105,9 @@
       "status": "ok",
       "error": "",
       "feature_url": "https://www.kaigokensaku.mhlw.go.jp/13/index.php?JigyosyoCd=1370800235-00&ServiceCd=510&action_kouhyou_detail_feature_index=true",
-      "detail_url": "https://www.kaigokensaku.mhlw.go.jp/13/index.php?JigyosyoCd=1370800235-00&ServiceCd=510&action_kouhyou_detail_024_kihon=true"
+      "detail_url": "https://www.kaigokensaku.mhlw.go.jp/13/index.php?JigyosyoCd=1370800235-00&ServiceCd=510&action_kouhyou_detail_024_kihon=true",
+      "last_attempt_at_jst": "2026-12-20T08:04:04+09:00",
+      "last_error": "feature:HTTP 503 | detail:HTTP 503"
     },
     {
       "no": 56,
@@ -1118,7 +1126,9 @@
       "status": "ok_partial_public_value",
       "error": "",
       "feature_url": "https://www.kaigokensaku.mhlw.go.jp/13/index.php?JigyosyoCd=1370807040-00&ServiceCd=510&action_kouhyou_detail_feature_index=true",
-      "detail_url": "https://www.kaigokensaku.mhlw.go.jp/13/index.php?JigyosyoCd=1370807040-00&ServiceCd=510&action_kouhyou_detail_024_kihon=true"
+      "detail_url": "https://www.kaigokensaku.mhlw.go.jp/13/index.php?JigyosyoCd=1370807040-00&ServiceCd=510&action_kouhyou_detail_024_kihon=true",
+      "last_attempt_at_jst": "2026-12-20T08:08:35+09:00",
+      "last_error": "feature:HTTP 503 | detail:HTTP 503"
     },
     {
       "no": 57,
@@ -1137,7 +1147,9 @@
       "status": "ok_partial_public_value",
       "error": "",
       "feature_url": "https://www.kaigokensaku.mhlw.go.jp/13/index.php?JigyosyoCd=1370806729-00&ServiceCd=510&action_kouhyou_detail_feature_index=true",
-      "detail_url": "https://www.kaigokensaku.mhlw.go.jp/13/index.php?JigyosyoCd=1370806729-00&ServiceCd=510&action_kouhyou_detail_024_kihon=true"
+      "detail_url": "https://www.kaigokensaku.mhlw.go.jp/13/index.php?JigyosyoCd=1370806729-00&ServiceCd=510&action_kouhyou_detail_024_kihon=true",
+      "last_attempt_at_jst": "2026-12-20T08:13:07+09:00",
+      "last_error": "feature:HTTP 503 | detail:HTTP 503"
     },
     {
       "no": 58,
@@ -1156,7 +1168,9 @@
       "status": "ok",
       "error": "",
       "feature_url": "https://www.kaigokensaku.mhlw.go.jp/13/index.php?JigyosyoCd=1370800292-00&ServiceCd=510&action_kouhyou_detail_feature_index=true",
-      "detail_url": "https://www.kaigokensaku.mhlw.go.jp/13/index.php?JigyosyoCd=1370800292-00&ServiceCd=510&action_kouhyou_detail_024_kihon=true"
+      "detail_url": "https://www.kaigokensaku.mhlw.go.jp/13/index.php?JigyosyoCd=1370800292-00&ServiceCd=510&action_kouhyou_detail_024_kihon=true",
+      "last_attempt_at_jst": "2026-12-20T08:17:39+09:00",
+      "last_error": "feature:HTTP 503 | detail:HTTP 503"
     },
     {
       "no": 59,
@@ -1175,7 +1189,9 @@
       "status": "ok",
       "error": "",
       "feature_url": "https://www.kaigokensaku.mhlw.go.jp/13/index.php?JigyosyoCd=1370800789-00&ServiceCd=510&action_kouhyou_detail_feature_index=true",
-      "detail_url": "https://www.kaigokensaku.mhlw.go.jp/13/index.php?JigyosyoCd=1370800789-00&ServiceCd=510&action_kouhyou_detail_024_kihon=true"
+      "detail_url": "https://www.kaigokensaku.mhlw.go.jp/13/index.php?JigyosyoCd=1370800789-00&ServiceCd=510&action_kouhyou_detail_024_kihon=true",
+      "last_attempt_at_jst": "2026-12-20T08:22:09+09:00",
+      "last_error": "feature:HTTP 503 | detail:HTTP 503"
     },
     {
       "no": 60,
@@ -1194,7 +1210,9 @@
       "status": "ok",
       "error": "",
       "feature_url": "https://www.kaigokensaku.mhlw.go.jp/13/index.php?JigyosyoCd=1370802694-00&ServiceCd=510&action_kouhyou_detail_feature_index=true",
-      "detail_url": "https://www.kaigokensaku.mhlw.go.jp/13/index.php?JigyosyoCd=1370802694-00&ServiceCd=510&action_kouhyou_detail_024_kihon=true"
+      "detail_url": "https://www.kaigokensaku.mhlw.go.jp/13/index.php?JigyosyoCd=1370802694-00&ServiceCd=510&action_kouhyou_detail_024_kihon=true",
+      "last_attempt_at_jst": "2026-12-20T08:26:42+09:00",
+      "last_error": "feature:HTTP 503 | detail:HTTP 503"
     },
     {
       "no": 61,
@@ -1213,7 +1231,9 @@
       "status": "ok",
       "error": "",
       "feature_url": "https://www.kaigokensaku.mhlw.go.jp/13/index.php?JigyosyoCd=1370801308-00&ServiceCd=510&action_kouhyou_detail_feature_index=true",
-      "detail_url": "https://www.kaigokensaku.mhlw.go.jp/13/index.php?JigyosyoCd=1370801308-00&ServiceCd=510&action_kouhyou_detail_024_kihon=true"
+      "detail_url": "https://www.kaigokensaku.mhlw.go.jp/13/index.php?JigyosyoCd=1370801308-00&ServiceCd=510&action_kouhyou_detail_024_kihon=true",
+      "last_attempt_at_jst": "2026-12-20T08:31:16+09:00",
+      "last_error": "feature:HTTP 503 | detail:HTTP 503"
     },
     {
       "no": 62,
@@ -1232,7 +1252,9 @@
       "status": "ok",
       "error": "",
       "feature_url": "https://www.kaigokensaku.mhlw.go.jp/13/index.php?JigyosyoCd=1370800284-00&ServiceCd=510&action_kouhyou_detail_feature_index=true",
-      "detail_url": "https://www.kaigokensaku.mhlw.go.jp/13/index.php?JigyosyoCd=1370800284-00&ServiceCd=510&action_kouhyou_detail_024_kihon=true"
+      "detail_url": "https://www.kaigokensaku.mhlw.go.jp/13/index.php?JigyosyoCd=1370800284-00&ServiceCd=510&action_kouhyou_detail_024_kihon=true",
+      "last_attempt_at_jst": "2026-12-20T08:35:48+09:00",
+      "last_error": "feature:HTTP 503 | detail:HTTP 503"
     },
     {
       "no": 63,
@@ -1251,7 +1273,9 @@
       "status": "ok",
       "error": "",
       "feature_url": "https://www.kaigokensaku.mhlw.go.jp/13/index.php?JigyosyoCd=1370801399-00&ServiceCd=510&action_kouhyou_detail_feature_index=true",
-      "detail_url": "https://www.kaigokensaku.mhlw.go.jp/13/index.php?JigyosyoCd=1370801399-00&ServiceCd=510&action_kouhyou_detail_024_kihon=true"
+      "detail_url": "https://www.kaigokensaku.mhlw.go.jp/13/index.php?JigyosyoCd=1370801399-00&ServiceCd=510&action_kouhyou_detail_024_kihon=true",
+      "last_attempt_at_jst": "2026-12-20T08:40:20+09:00",
+      "last_error": "feature:HTTP 503 | detail:HTTP 503"
     },
     {
       "no": 64,
@@ -1270,7 +1294,9 @@
       "status": "ok",
       "error": "",
       "feature_url": "https://www.kaigokensaku.mhlw.go.jp/13/index.php?JigyosyoCd=1370803080-00&ServiceCd=510&action_kouhyou_detail_feature_index=true",
-      "detail_url": "https://www.kaigokensaku.mhlw.go.jp/13/index.php?JigyosyoCd=1370803080-00&ServiceCd=510&action_kouhyou_detail_024_kihon=true"
+      "detail_url": "https://www.kaigokensaku.mhlw.go.jp/13/index.php?JigyosyoCd=1370803080-00&ServiceCd=510&action_kouhyou_detail_024_kihon=true",
+      "last_attempt_at_jst": "2026-12-20T08:44:53+09:00",
+      "last_error": "feature:HTTP 503 | detail:HTTP 503"
     },
     {
       "no": 65,
@@ -1289,7 +1315,9 @@
       "status": "ok",
       "error": "",
       "feature_url": "https://www.kaigokensaku.mhlw.go.jp/13/index.php?JigyosyoCd=1370803429-00&ServiceCd=510&action_kouhyou_detail_feature_index=true",
-      "detail_url": "https://www.kaigokensaku.mhlw.go.jp/13/index.php?JigyosyoCd=1370803429-00&ServiceCd=510&action_kouhyou_detail_024_kihon=true"
+      "detail_url": "https://www.kaigokensaku.mhlw.go.jp/13/index.php?JigyosyoCd=1370803429-00&ServiceCd=510&action_kouhyou_detail_024_kihon=true",
+      "last_attempt_at_jst": "2026-12-20T08:54:24+09:00",
+      "last_error": "feature:HTTP 503 | detail:HTTP 503"
     },
     {
       "no": 66,
@@ -1308,7 +1336,9 @@
       "status": "ok",
       "error": "",
       "feature_url": "https://www.kaigokensaku.mhlw.go.jp/13/index.php?JigyosyoCd=1370804096-00&ServiceCd=510&action_kouhyou_detail_feature_index=true",
-      "detail_url": "https://www.kaigokensaku.mhlw.go.jp/13/index.php?JigyosyoCd=1370804096-00&ServiceCd=510&action_kouhyou_detail_024_kihon=true"
+      "detail_url": "https://www.kaigokensaku.mhlw.go.jp/13/index.php?JigyosyoCd=1370804096-00&ServiceCd=510&action_kouhyou_detail_024_kihon=true",
+      "last_attempt_at_jst": "2026-12-20T08:58:59+09:00",
+      "last_error": "feature:HTTP 503 | detail:HTTP 503"
     },
     {
       "no": 67,
@@ -1327,7 +1357,9 @@
       "status": "ok",
       "error": "",
       "feature_url": "https://www.kaigokensaku.mhlw.go.jp/13/index.php?JigyosyoCd=1370805200-00&ServiceCd=510&action_kouhyou_detail_feature_index=true",
-      "detail_url": "https://www.kaigokensaku.mhlw.go.jp/13/index.php?JigyosyoCd=1370805200-00&ServiceCd=510&action_kouhyou_detail_024_kihon=true"
+      "detail_url": "https://www.kaigokensaku.mhlw.go.jp/13/index.php?JigyosyoCd=1370805200-00&ServiceCd=510&action_kouhyou_detail_024_kihon=true",
+      "last_attempt_at_jst": "2026-12-20T09:03:29+09:00",
+      "last_error": "feature:HTTP 503 | detail:HTTP 503"
     },
     {
       "no": 68,
@@ -1346,7 +1378,9 @@
       "status": "ok",
       "error": "",
       "feature_url": "https://www.kaigokensaku.mhlw.go.jp/13/index.php?JigyosyoCd=1370805820-00&ServiceCd=510&action_kouhyou_detail_feature_index=true",
-      "detail_url": "https://www.kaigokensaku.mhlw.go.jp/13/index.php?JigyosyoCd=1370805820-00&ServiceCd=510&action_kouhyou_detail_024_kihon=true"
+      "detail_url": "https://www.kaigokensaku.mhlw.go.jp/13/index.php?JigyosyoCd=1370805820-00&ServiceCd=510&action_kouhyou_detail_024_kihon=true",
+      "last_attempt_at_jst": "2026-12-20T09:08:02+09:00",
+      "last_error": "feature:HTTP 503 | detail:HTTP 503"
     },
     {
       "no": 69,
@@ -1365,7 +1399,9 @@
       "status": "ok",
       "error": "",
       "feature_url": "https://www.kaigokensaku.mhlw.go.jp/13/index.php?JigyosyoCd=1370807347-00&ServiceCd=510&action_kouhyou_detail_feature_index=true",
-      "detail_url": "https://www.kaigokensaku.mhlw.go.jp/13/index.php?JigyosyoCd=1370807347-00&ServiceCd=510&action_kouhyou_detail_024_kihon=true"
+      "detail_url": "https://www.kaigokensaku.mhlw.go.jp/13/index.php?JigyosyoCd=1370807347-00&ServiceCd=510&action_kouhyou_detail_024_kihon=true",
+      "last_attempt_at_jst": "2026-12-20T09:12:33+09:00",
+      "last_error": "feature:HTTP 503 | detail:HTTP 503"
     },
     {
       "no": 70,
@@ -1384,7 +1420,9 @@
       "status": "ok",
       "error": "",
       "feature_url": "https://www.kaigokensaku.mhlw.go.jp/13/index.php?JigyosyoCd=1370902924-00&ServiceCd=510&action_kouhyou_detail_feature_index=true",
-      "detail_url": "https://www.kaigokensaku.mhlw.go.jp/13/index.php?JigyosyoCd=1370902924-00&ServiceCd=510&action_kouhyou_detail_024_kihon=true"
+      "detail_url": "https://www.kaigokensaku.mhlw.go.jp/13/index.php?JigyosyoCd=1370902924-00&ServiceCd=510&action_kouhyou_detail_024_kihon=true",
+      "last_attempt_at_jst": "2026-12-20T09:17:06+09:00",
+      "last_error": "feature:HTTP 503 | detail:HTTP 503"
     },
     {
       "no": 71,
@@ -1403,7 +1441,9 @@
       "status": "ok",
       "error": "",
       "feature_url": "https://www.kaigokensaku.mhlw.go.jp/13/index.php?JigyosyoCd=1370902940-00&ServiceCd=510&action_kouhyou_detail_feature_index=true",
-      "detail_url": "https://www.kaigokensaku.mhlw.go.jp/13/index.php?JigyosyoCd=1370902940-00&ServiceCd=510&action_kouhyou_detail_024_kihon=true"
+      "detail_url": "https://www.kaigokensaku.mhlw.go.jp/13/index.php?JigyosyoCd=1370902940-00&ServiceCd=510&action_kouhyou_detail_024_kihon=true",
+      "last_attempt_at_jst": "2026-12-20T09:21:40+09:00",
+      "last_error": "feature:HTTP 503 | detail:HTTP 503"
     },
     {
       "no": 72,
@@ -1422,7 +1462,9 @@
       "status": "ok",
       "error": "",
       "feature_url": "https://www.kaigokensaku.mhlw.go.jp/13/index.php?JigyosyoCd=1370902932-00&ServiceCd=510&action_kouhyou_detail_feature_index=true",
-      "detail_url": "https://www.kaigokensaku.mhlw.go.jp/13/index.php?JigyosyoCd=1370902932-00&ServiceCd=510&action_kouhyou_detail_024_kihon=true"
+      "detail_url": "https://www.kaigokensaku.mhlw.go.jp/13/index.php?JigyosyoCd=1370902932-00&ServiceCd=510&action_kouhyou_detail_024_kihon=true",
+      "last_attempt_at_jst": "2026-12-20T09:26:15+09:00",
+      "last_error": "feature:HTTP 503 | detail:HTTP 503"
     },
     {
       "no": 73,
@@ -1441,7 +1483,9 @@
       "status": "ok",
       "error": "",
       "feature_url": "https://www.kaigokensaku.mhlw.go.jp/13/index.php?JigyosyoCd=1370900316-00&ServiceCd=510&action_kouhyou_detail_feature_index=true",
-      "detail_url": "https://www.kaigokensaku.mhlw.go.jp/13/index.php?JigyosyoCd=1370900316-00&ServiceCd=510&action_kouhyou_detail_024_kihon=true"
+      "detail_url": "https://www.kaigokensaku.mhlw.go.jp/13/index.php?JigyosyoCd=1370900316-00&ServiceCd=510&action_kouhyou_detail_024_kihon=true",
+      "last_attempt_at_jst": "2026-12-20T09:30:43+09:00",
+      "last_error": "feature:HTTP 503 | detail:HTTP 503"
     },
     {
       "no": 74,
@@ -1460,7 +1504,9 @@
       "status": "ok",
       "error": "",
       "feature_url": "https://www.kaigokensaku.mhlw.go.jp/13/index.php?JigyosyoCd=1370900308-00&ServiceCd=510&action_kouhyou_detail_feature_index=true",
-      "detail_url": "https://www.kaigokensaku.mhlw.go.jp/13/index.php?JigyosyoCd=1370900308-00&ServiceCd=510&action_kouhyou_detail_024_kihon=true"
+      "detail_url": "https://www.kaigokensaku.mhlw.go.jp/13/index.php?JigyosyoCd=1370900308-00&ServiceCd=510&action_kouhyou_detail_024_kihon=true",
+      "last_attempt_at_jst": "2026-12-20T09:35:18+09:00",
+      "last_error": "feature:HTTP 503 | detail:HTTP 503"
     },
     {
       "no": 75,
